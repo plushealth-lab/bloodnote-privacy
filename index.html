@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>혈당노트 개인정보처리방침</title>
-<meta name="description" content="혈당노트(com.plushealth.bloodsugar) 개인정보처리방침 — 기록은 기기에만 저장됩니다.">
+<meta name="description" content="혈당노트(com.plushealth.bloodsugar) 개인정보처리방침 — 기록은 기기에만 저장되며, 수집·전송하는 정보가 없습니다.">
 <style>
   :root{
     --bg:#eef1f4; --card:#fafbfc; --text:#17202a; --muted:#465667; --border:#c9d3dc;
@@ -39,6 +39,7 @@
   th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.55}
   th{background:var(--soft);color:#0f2f52;font-weight:700;white-space:nowrap}
   .warn{background:#fff1f1;border:1px solid #e9b4b4;border-radius:10px;padding:12px 14px;font-weight:700;color:#7a1c1c}
+  .okbox{background:#eef7ee;border:1px solid #b7d8b7;border-radius:10px;padding:12px 14px;font-weight:700;color:#1d4d1d}
   .mail{display:inline-block;font-weight:800;color:var(--accent);word-break:break-all}
   a{color:var(--accent)}
   footer{color:var(--muted);font-size:13px;text-align:center;margin-top:22px;line-height:1.65}
@@ -71,119 +72,112 @@
       </div>
       <div>
         <h1>혈당노트 개인정보처리방침</h1>
-        <p class="sub">혈당노트 (Android · 패키지명 com.plushealth.bloodsugar)</p>
+        <p class="sub">혈당노트 (Android · 패키지명 com.plushealth.bloodsugar · 무료판 1.0.0)</p>
       </div>
     </div>
     <div class="meta">
       <b>시행일</b> 2026년 12월 26일 &nbsp;·&nbsp; <b>버전</b> 1.0.0 &nbsp;·&nbsp; <b>문의</b> <a class="mail" href="mailto:plushealth.help@gmail.com">plushealth.help@gmail.com</a>
     </div>
     <p class="summary">
-      혈당노트는 회원가입도, 서버도 없습니다. 사용자가 입력한 혈당·혈압·당화혈색소·메모 기록은
-      <b>사용자의 휴대폰 안에만</b> 저장되며 개발자는 볼 수 없습니다.
+      혈당노트는 회원가입도, 서버도, 광고도 없습니다. 사용자가 입력한 혈당·혈압·당화혈색소·메모 기록은
+      <b>사용자의 휴대폰 안에만</b> 저장되며, 개발자는 볼 수 없고 기기 밖으로 전송되지 않습니다.
     </p>
   </header>
 
   <section>
     <h2><span class="n">1</span>총칙 · 적용 범위</h2>
     <p>이 개인정보처리방침은 혈당노트(이하 "앱")가 사용자의 정보를 어떻게 다루는지 설명합니다. 앱을 설치하고 사용하면 이 방침에 동의한 것으로 봅니다.</p>
-    <div class="warn">⚠ 비의료기기 안내 — 이 앱은 의료기기(의료용 소프트웨어)가 아니며, 질병의 진단·치료·예방을 목적으로 하지 않습니다. 앱이 보여 주는 수치 기준과 음식 정보는 참고용이며, 혈당 관리와 치료 결정은 반드시 의사 등 의료 전문가의 지도에 따라 주세요.</div>
+    <div class="warn">⚠ 비의료기기 안내 — 이 앱은 의료기기(의료용 소프트웨어)가 아니며, 질병의 진단·치료·예방을 목적으로 하지 않습니다. 앱이 보여 주는 수치 기준과 음식 정보는 참고용이며, 의학적 진단·처방을 대신하지 않습니다. 혈당 관리와 치료 결정은 반드시 의사 등 의료 전문가의 지도에 따라 주세요. 응급 상황에서는 즉시 119 또는 가까운 의료기관에 연락하세요.</div>
   </section>
 
   <section>
-    <h2><span class="n">2</span>수집하는 정보 — 기기에만 저장됩니다</h2>
-    <p>앱은 개발자의 서버로 <b>어떤 개인정보도 전송하지 않습니다.</b> 개발자는 서버를 운영하지 않으며, 앱에는 계정·로그인·클라우드 동기화 기능이 없습니다.</p>
+    <h2><span class="n">2</span>수집·전송하는 정보 — 없음</h2>
+    <div class="okbox">혈당노트는 어떤 개인정보도 수집하지 않으며, 기기 밖으로 전송하지 않습니다.</div>
+    <ul>
+      <li>앱은 <b>완전히 오프라인</b>으로 동작합니다. 개발자 서버를 운영하지 않으며, 계정·로그인·클라우드 동기화 기능이 없습니다.</li>
+      <li>앱에 선언된 권한은 <b>알림(POST_NOTIFICATIONS)</b>과 <b>재부팅 완료(RECEIVE_BOOT_COMPLETED)</b> 뿐이며, <b>인터넷(INTERNET) 권한이 없습니다.</b></li>
+      <li>앱에는 광고 SDK·분석 SDK·추적 도구가 들어 있지 않으며, 광고 식별자를 수집하지 않습니다. 앱 안에 유료 상품이나 과금 기능도 없습니다.</li>
+    </ul>
     <table>
-      <thead><tr><th>항목</th><th>저장 위치</th><th>서버 전송</th></tr></thead>
+      <thead><tr><th>항목</th><th>저장 위치</th><th>기기 밖 전송</th></tr></thead>
       <tbody>
         <tr><td>혈당 기록(공복·식전·식후·취침전), 기록 시각</td><td>휴대폰 앱 내부 저장소(로컬)</td><td>없음</td></tr>
         <tr><td>혈압 · 당화혈색소 · 검사 수치 체크표(키·몸무게·BMI 등 사용자가 입력한 값)</td><td>휴대폰 앱 내부 저장소(로컬)</td><td>없음</td></tr>
         <tr><td>식사 체크 · 식사시간 · 메모 · 복약 체크</td><td>휴대폰 앱 내부 저장소(로컬)</td><td>없음</td></tr>
-        <tr><td>앱 설정(테마, 글씨 크기, 혈당 기준, 알림 등)</td><td>휴대폰 앱 내부 저장소(로컬)</td><td>없음</td></tr>
+        <tr><td>앱 설정(테마, 글씨 크기, 혈당 기준 등)</td><td>휴대폰 앱 내부 저장소(로컬)</td><td>없음</td></tr>
         <tr><td>문의 메일을 보낼 때 적은 내용</td><td>사용자의 메일 앱을 통해 이메일로만 전달</td><td>사용자가 직접 보낸 메일에 한함</td></tr>
       </tbody>
     </table>
-    <p>앱은 전화번호·주소·연락처·사진·위치 정보에 접근하지 않습니다. 건강 데이터 플랫폼(Google Health Connect·Fit 등)과도 연동하지 않습니다.</p>
+    <p>위 표의 문의 메일 외에 앱이 개발자에게 알려 주는 정보는 없습니다. 앱은 전화번호·주소·연락처·사진·위치 정보에 접근하지 않으며, Google Health Connect·Fit 등 건강 데이터 플랫폼과도 연동하지 않습니다.</p>
   </section>
 
   <section>
-    <h2><span class="n">3</span>선택형 AES-256 암호화 백업</h2>
-    <p>사용자가 원할 때만 <b>설정 &gt; 백업·복원 &gt; 백업 파일 내보내기</b>로 기록 전체를 파일 하나로 만들 수 있습니다.</p>
+    <h2><span class="n">3</span>기기 내 단독 저장</h2>
+    <ul>
+      <li>기록은 다른 앱이 접근할 수 없는 <b>앱 내부 저장소</b>에만 저장됩니다.</li>
+      <li>Android 자동 백업은 꺼져 있습니다(<b>allowBackup=false</b>). 기기 백업·클라우드로 기록이 올라가지 않습니다.</li>
+      <li>앱에는 인터넷 권한이 없어 기록을 기기 밖으로 보낼 수 없습니다.</li>
+      <li>기록을 보관하는 목적은 오직 사용자의 기록 관리이며, 보관 기간은 "사용자가 지우거나 앱을 삭제할 때까지"입니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>선택형 AES-256-GCM 암호화 백업</h2>
+    <p>사용자가 원할 때만 <b>설정 &gt; 백업·복원 &gt; 백업 파일 내보내기</b>로 기록 전체를 파일 하나로 만들 수 있습니다. 백업은 사용자가 직접 시작하는 동작이며, 개발자 서버로 전송되지 않습니다.</p>
     <ul>
       <li>비밀번호를 입력하면 <b>AES-256-GCM</b>(키 유도 PBKDF2-SHA256, 100,000회)으로 <b>휴대폰 안에서</b> 암호화되어 저장됩니다.</li>
       <li>비밀번호를 비워 두면 일반 JSON 파일로 저장됩니다.</li>
-      <li>백업 파일은 사용자가 선택한 곳(다운로드 폴더 · 카카오톡 · 이메일 등)에만 저장되며, <b>개발자에게 전송되지 않습니다.</b></li>
+      <li>백업 파일은 사용자가 선택한 곳(다운로드 폴더 · 카카오톡 · 이메일 등)에만 저장됩니다. 사용자가 다른 앱이나 서비스로 보내는 경우에는 그 서비스의 약관·개인정보처리방침이 적용됩니다.</li>
       <li>비밀번호를 잊어버리면 개발자도 복구할 수 없습니다(비밀번호를 보관하지 않음).</li>
       <li>내보낸 백업 파일은 사용자가 직접 안전하게 보관·삭제해야 합니다.</li>
     </ul>
   </section>
 
   <section>
-    <h2><span class="n">4</span>기록 삭제 방법 (내 기기에서 직접)</h2>
+    <h2><span class="n">5</span>데이터 삭제 방법 (내 기기에서 직접)</h2>
     <ol>
-      <li><b>기록만 지우기</b>: 앱 &gt; 설정 &gt; 백업·복원 &gt; <b>모든 기록 초기화</b> (확인 창에서 2단계 확인) — 혈당·혈압·혈당화색소·메모·검사 수치·예약된 식후 알림이 지워집니다. 테마·글씨 크기·혈당 기준 설정은 유지됩니다.</li>
-      <li><b>앱과 모든 데이터 완전 삭제</b>: 휴대폰 설정 &gt; 애플리케이션 &gt; 혈당노트 &gt; 저장공간 &gt; <b>데이터 삭제</b>, 또는 앱 삭제. 앱 내부 저장소의 기록과 설정이 모두 지워집니다.</li>
+      <li><b>기록만 지우기</b>: 앱 &gt; 설정 &gt; 백업·복원 &gt; <b>모든 기록 초기화</b> (확인 창에서 2단계 확인) — 혈당·혈압·당화혈색소·메모·식사시간·복약 체크·검사 수치 기록이 삭제됩니다. 테마·글씨 크기·혈당 기준 설정은 유지됩니다.</li>
+      <li><b>앱과 모든 데이터 완전 삭제</b>: 앱 삭제, 또는 휴대폰 설정 &gt; 애플리케이션 &gt; 혈당노트 &gt; 저장공간 &gt; <b>데이터 삭제</b>. 기기 내부 저장소의 기록과 설정이 즉시 모두 지워집니다.</li>
       <li>내보낸 백업 파일(JSON)은 파일 앱에서 사용자가 직접 삭제합니다.</li>
     </ol>
-    <p>앱이 데이터를 보관하는 목적은 오직 사용자의 기록 관리이며, 보관 기간은 "사용자가 지우거나 앱을 삭제할 때까지"입니다.</p>
+    <p>앱은 서버에 계정을 만들지 않으므로, 서버 계정 삭제 절차나 계정 삭제 전용 웹 주소는 두지 않습니다. 삭제는 위 방법으로 사용자가 기기에서 직접, 즉시 할 수 있습니다.</p>
   </section>
 
   <section>
-    <h2><span class="n">5</span>광고 — Google AdMob SDK 안내</h2>
-    <p>혈당노트는 무료로 제공되며, <b>프리미엄(1회 결제)을 구매하지 않은 경우</b>에만 상단 배너 광고가 표시됩니다. 광고 영역은 <b>기록 · 건강정보 · 설정 · (미구매) 프리미엄</b> 화면이며, <b>오늘 화면</b>과 <b>프리미엄 구매자</b>에게는 광고가 표시되지 않습니다.</p>
+    <h2><span class="n">6</span>권한 안내</h2>
     <ul>
-      <li>광고는 Google 의 <b>Google Mobile Ads SDK(AdMob)</b>로 제공됩니다. 광고를 불러오고 표시하기 위해 앱은 인터넷 접속 권한을 사용합니다.</li>
-      <li>AdMob SDK 는 광고 게재·측정·부정 클릭 방지 등을 위해 <b>광고 ID(Advertising ID)</b>, 기기 정보(모델·운영체제 버전·언어·대략적 지역), IP 주소, 앱 정보를 수집·이용할 수 있으며 Google 의 개인정보처리방침에 따라 처리됩니다.</li>
-      <li><b>AdMob 은 사용자의 혈당·혈압·당화혈색소·메모 등 건강 기록에 접근하지 못합니다.</b> 건강 기록은 앱 내부 저장소에만 있고 광고 SDK 와 공유되지 않습니다.</li>
-      <li>사용자는 휴대폰 설정(Android: 설정 &gt; Google &gt; 광고 또는 설정 &gt; 개인정보 보호 &gt; 광고)에서 <b>광고 ID 재설정·맞춤 광고 삭제</b>를 할 수 있습니다. 프리미엄을 구매하면 광고는 더 이상 표시되지 않습니다.</li>
-      <li>Google 의 개인정보 처리: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a> · 광고 설정: <a href="https://adssettings.google.com" target="_blank" rel="noopener">https://adssettings.google.com</a></li>
+      <li><b>알림 권한(POST_NOTIFICATIONS)</b>: 식후 1·2시간 알림을 위한 선택 권한입니다. 현재 무료판 1.0.0은 알림을 예약하지 않으며, 권한을 허용하지 않아도 모든 기능을 사용할 수 있습니다.</li>
+      <li><b>재부팅 완료(RECEIVE_BOOT_COMPLETED)</b>: 폰을 다시 켰을 때 예약해 둔 알림을 다시 등록하는 데만 사용합니다. 알림 내용은 기기에만 저장됩니다.</li>
+      <li><b>인터넷 권한</b>: 없음. 앱은 인터넷에 연결하지 않으며 기록을 서버로 전송하지 않습니다.</li>
     </ul>
   </section>
 
   <section>
-    <h2><span class="n">6</span>Google Play 결제(프리미엄) 처리</h2>
+    <h2><span class="n">7</span>제3자 제공 · 위탁 · 국외 이전 — 없음</h2>
     <ul>
-      <li>프리미엄(평생 이용권, 1회 결제) 결제는 <b>Google Play Billing</b> 으로 처리됩니다. 결제 수단·카드 정보는 Google 이 처리하며 <b>개발자는 볼 수 없고 보관하지 않습니다.</b></li>
-      <li>앱은 Google Play 가 알려 주는 <b>구매·환불 여부</b>만 확인해 잠금을 해제하고, 그 결과를 기기에 저장합니다.</li>
-      <li>환불·결제 문의는 Google Play 고객 지원 또는 문의 이메일로 보내 주세요.</li>
-      <li>결제 확인을 위해 앱은 Google Play 와 통신하며, 그 과정에서 Google 이 수집하는 정보에는 Google Play 개인정보처리방침이 적용됩니다.</li>
+      <li>개발자는 사용자의 기록을 제3자에게 판매·대여·제공하지 않으며, 처리 업무를 위탁하거나 국외로 이전하지 않습니다.</li>
+      <li>앱에는 광고·분석·추적 등 제3자 서비스가 연동되어 있지 않습니다.</li>
+      <li>사용자가 백업 파일을 이메일·카카오톡 등으로 직접 보내거나 문의 메일을 보내는 경우에는 사용자가 선택한 서비스의 약관·개인정보처리방침이 적용됩니다.</li>
     </ul>
   </section>
 
   <section>
-    <h2><span class="n">7</span>알림(식후 1·2시간 알림) · 권한</h2>
-    <ul>
-      <li><b>알림 권한</b>: 식후 1·2시간 혈당 측정 알림(프리미엄 기능)을 보내기 위해서만 사용합니다. 권한을 허용하지 않아도 나머지 기능은 모두 사용할 수 있습니다.</li>
-      <li><b>재부팅 후 자동 시작(RECEIVE_BOOT_COMPLETED)</b>: 폰을 다시 켰을 때 예약해 둔 식후 알림을 다시 등록하는 데만 사용하며, 알림 내용은 기기에만 저장됩니다.</li>
-      <li><b>인터넷</b>: 광고 표시와 Google Play 결제 확인에만 사용합니다. 혈당 기록은 서버로 전송하지 않습니다.</li>
-      <li>알림·예약 내용은 앱의 <b>설정 &gt; 모든 기록 초기화</b> 또는 식사 체크 해제로 언제든 지울 수 있습니다.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2><span class="n">8</span>제3자 제공 · 위탁 · 국외 이전</h2>
-    <p>개발자는 사용자의 기록을 제3자에게 판매·대여·제공하지 않습니다. 다만 아래 두 서비스는 각자의 약관에 따라 처리됩니다.</p>
-    <table>
-      <thead><tr><th>서비스</th><th>목적</th><th>다루는 정보</th></tr></thead>
-      <tbody>
-        <tr><td>Google AdMob (Google LLC 등)</td><td>광고 게재·측정</td><td>광고 ID, 기기·IP 정보 등 (건강 기록 제외)</td></tr>
-        <tr><td>Google Play Billing (Google LLC 등)</td><td>결제·구매 확인</td><td>Google 계정의 구매 내역 (결제 수단 정보는 Google 처리)</td></tr>
-      </tbody>
-    </table>
-  </section>
-
-  <section>
-    <h2><span class="n">9</span>아동의 개인정보</h2>
+    <h2><span class="n">8</span>아동의 개인정보</h2>
     <p>앱은 만 14세 미만 아동을 주 사용 대상으로 하지 않으며, 아동으로부터 개인정보를 알면서 수집하지 않습니다. 기록은 어느 연령이든 기기에만 저장됩니다.</p>
   </section>
 
   <section>
-    <h2><span class="n">10</span>안전성 · 이용자의 권리 · 문의</h2>
+    <h2><span class="n">9</span>안전성 · 이용자의 권리 · 문의</h2>
     <ul>
       <li>기록은 앱 내부 저장소(다른 앱이 접근할 수 없는 영역)에 저장되고, Android 자동 백업은 꺼져 있습니다(allowBackup=false).</li>
       <li>사용자는 언제든지 자신의 기록을 <b>조회·내보내기·수정·삭제</b>할 수 있습니다(앱 안에서 직접).</li>
       <li>개인정보 관련 문의·건의: <a class="mail" href="mailto:plushealth.help@gmail.com">plushealth.help@gmail.com</a> (앱 &gt; 설정 &gt; 문의·건의 로도 보낼 수 있습니다.)</li>
-      <li>이 방침이 바뀌면 앱 업데이트 및 이 페이지에 시행일과 함께 게시합니다.</li>
     </ul>
+  </section>
+
+  <section>
+    <h2><span class="n">10</span>방침 변경</h2>
+    <p>이 방침이 바뀌면 앱 업데이트 및 이 페이지에 시행일과 함께 게시합니다. 향후 광고·유료 기능 등이 추가되는 경우에는 시행 전에 본 방침을 개정·공지합니다.</p>
   </section>
 
   <footer>
